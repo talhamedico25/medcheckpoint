@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedCheckpoint - Health Consultation Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-heartbeat"></i>
+                <span>MedCheckpoint</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Your Personal Health Assistant</h1>
+                <p>Get instant answers to your health queries and symptoms from our AI-powered chatbot. Free, confidential, and available 24/7.</p>
+                <a href="#chat-section" class="btn-primary">Start Chatting</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2>Why Choose MedCheckpoint?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>24/7 Availability</h3>
+                    <p>Access health assistance anytime, anywhere. No appointments needed.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Confidential & Secure</h3>
+                    <p>Your health information stays private and secure with us.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI-Powered Assistance</h3>
+                    <p>Get instant responses powered by advanced AI technology.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Expert Information</h3>
+                    <p>Based on general medical knowledge and best practices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Symptoms -->
+    <section class="quick-symptoms">
+        <div class="container">
+            <h2>Quick Symptom Check</h2>
+            <p>Click on a common symptom to get started</p>
+            <div class="symptoms-grid">
+                <button class="symptom-btn" data-symptom="headache">
+                    <i class="fas fa-head-side"></i>
+                    <span>Headache</span>
+                </button>
+                <button class="symptom-btn" data-symptom="fever">
+                    <i class="fas fa-thermometer-half"></i>
+                    <span>Fever</span>
+                </button>
+                <button class="symptom-btn" data-symptom="cough">
+                    <i class="fas fa-lungs"></i>
+                    <span>Cough</span>
+                </button>
+                <button class="symptom-btn" data-symptom="cold">
+                    <i class="fas fa-snowflake"></i>
+                    <span>Cold</span>
+                </button>
+                <button class="symptom-btn" data-symptom="sore throat">
+                    <i class="fas fa-comments"></i>
+                    <span>Sore Throat</span>
+                </button>
+                <button class="symptom-btn" data-symptom="stomach ache">
+                    <i class="fas fa-stomach"></i>
+                    <span>Stomach Ache</span>
+                </button>
+                <button class="symptom-btn" data-symptom="fatigue">
+                    <i class="fas fa-battery-half"></i>
+                    <span>Fatigue</span>
+                </button>
+                <button class="symptom-btn" data-symptom="body pain">
+                    <i class="fas fa-child"></i>
+                    <span>Body Pain</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chat Section -->
+    <section id="chat-section" class="chat-section">
+        <div class="container">
+            <div class="chat-container">
+                <div class="chat-header">
+                    <div class="chatbot-info">
+                        <div class="chatbot-avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="chatbot-details">
+                            <h3>Health Assistant</h3>
+                            <span class="status"><span class="online-dot"></span> Online</span>
+                        </div>
+                    </div>
+                    <button class="clear-chat-btn" id="clearChat">
+                        <i class="fas fa-trash-alt"></i> Clear Chat
+                    </button>
+                </div>
+                
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message bot-message">
+                        <div class="message-avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="message-content">
+                            <p>Hello! I'm your health assistant. Describe your symptoms or health concerns, and I'll provide helpful information.</p>
+                            <span class="message-time">Just now</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chat-input-container">
+                    <div class="input-wrapper">
+                        <textarea 
+                            id="userInput" 
+                            placeholder="Describe your symptoms or health concern..."
+                            rows="1"
+                        ></textarea>
+                        <button class="send-btn" id="sendBtn">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                    <p class="disclaimer-text">⚠️ This is not a substitute for professional medical advice</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founders Section -->
+    <section class="founders-section">
+        <div class="container">
+            <div class="section-divider">
+                <span class="divider-line"></span>
+            </div>
+            <h2>Meet Our Founders</h2>
+            <div class="founders-grid">
+                <!-- Founder 1 - Talha -->
+                <div class="founder-card">
+                    <div class="founder-image">
+                        <img src="https://ui-avatars.com/api/?name=Talha&background=4F46E5&color=fff&size=200" alt="Talha">
+                    </div>
+                    <h3 class="founder-name">Talha</h3>
+                    <p class="founder-bio">Passionate about leveraging technology to improve healthcare accessibility. Believer in the power of AI to democratize health information.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com" target="_blank" class="social-btn instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" class="social-btn linkedin">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:talha@medcheckpoint.com" class="social-btn email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Founder 2 - Vareesha -->
+                <div class="founder-card">
+                    <div class="founder-image">
+                        <img src="https://ui-avatars.com/api/?name=Vareesha&background=10B981&color=fff&size=200" alt="Vareesha">
+                    </div>
+                    <h3 class="founder-name">Vareesha</h3>
+                    <p class="founder-bio">Driven by the mission to make health information free and accessible to everyone. Combining healthcare expertise with innovative tech solutions.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com" target="_blank" class="social-btn instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" class="social-btn linkedin">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:vareesha@medcheckpoint.com" class="social-btn email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>MedCheckpoint</span>
+                    </div>
+                    <p>Your trusted health consultation companion.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="disclaimer.html">Medical Disclaimer</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MedCheckpoint. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
